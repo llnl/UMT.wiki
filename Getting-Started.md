@@ -9,9 +9,10 @@ The cmg file specifies the X*Y*Z mpi processor decomposition and the starting nu
 Using the script to generate a 8x8x4 MPI layout with 32*32*32 zones per rank looks like this
 
 1. Edit the first few lines of the mkcmg.sh script to your desired MPI layout, e.g.
-```px=8
-   py=8
-   pz=4
+```
+px=8
+py=8
+pz=4
 ```
 2. Run mkcmg.sh, supplying a number of zones for each mpi rank and directing the output to a file named *.cmg
 
